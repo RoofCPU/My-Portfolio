@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Ching Kai Jian</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Roof<span>CPU</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="biodata.html"><i class="fas fa-user"></i> Biodata</a></li>
+                <li><a href="portfolio.html" class="active"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+                <li><a href="video.html"><i class="fas fa-video"></i> My Video</a></li>
+                <li><a href="comments.html"><i class="fas fa-comments"></i> Comments</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="portfolio-section">
+        <div class="container">
+            <h1 class="page-title">My Portfolio</h1>
+            <p class="page-subtitle">A collection of my recent projects and work</p>
+            
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="Animation">Animation</button>
+                <button class="filter-btn" data-filter="AR">Augmented Reality</button>
+                <button class="filter-btn" data-filter="Graphics">Computer Graphics</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="Animation">
+                    <div class="portfolio-img">
+                        <a href="images/project1.jpg"><img src="images/project1.jpg" alt="Animation" class="loaded"></a>
+<div class="portfolio-overlay">
+              <a href="https://www.youtube.com/embed/dg5xdYHkAbM?si=Q5aDKYvnJTDDoAZK" class="view-btn">View Details</a>
+            </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Animation Video Advertisement</h3>
+                        <p>An animation video of the advertisement created together with other classmates</p>
+                        <div class="portfolio-tech">
+                            <span>Animation</span>
+                            <span>Blender</span>
+                            <span>Advertisement</span>
+                            <span>Video</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="AR">
+                    <div class="portfolio-img">
+                        <a href="images/snowbox.jpg"><img src="images/snowbox.jpg" alt="Augmented Reality" class="loaded"></a>
+                        <div class="portfolio-overlay">
+                            <a href="AR.html" class="view-btn">View Details</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Augmented Reality</h3>
+                        <p>Augmented Reality with <a href="images/snowbox.jpg" download>audio</a> and <a href="images/coin.jpg" download>video</a> integration</p>
+                        <div class="portfolio-tech">
+						<p>Hint: Download image from link at audio/video word and show the images to camera after clicking 'View Details'</p>
+                            <span>AR</span>
+                            <span>Audio</span>
+                            <span>Video</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item" data-category="Graphics">
+                    <div class="portfolio-img">
+                        <a href="images/graphics.jpg"><img src="images/graphics.jpg" alt="Computer Graphics" class="loaded"></a>
+<div class="portfolio-overlay">
+              <a href="Graphics.html" class="view-btn">View Details</a>
+            </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Computer Graphics</h3>
+                        <p>Computer Graphics created in browser using HTML + JavaScript Code </p>
+						<p>Hint: Press left and right arrow key to move the skateboard after clicking 'View Details'</p>
+                        <div class="portfolio-tech">
+                            <span>Computer Graphics</span>
+                            <span>HTML5</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+				
+				<div class="portfolio-item" data-category="AR">
+                    <div class="portfolio-img">
+                        <a href="images/Lagenda Jambatan Tamparuli.webp"><img src="images/Lagenda Jambatan Tamparuli.webp" alt="Augmented Reality Website" class="loaded"></a>
+<div class="portfolio-overlay">
+              <a href="https://roofcpu.github.io/LAGENDA_JAMBATAN_TAMPARULI/" class="view-btn">View Details</a>
+            </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Augmented Reality Website</h3>
+                        <p>A website introducing a folklore of Sabah utilizing Augmented Reality</p>
+						<p>Hint: The website will introduce about how to use the Augmented Reality technology to experience the folklore of Sabah</p>
+                        <div class="portfolio-tech">
+                            <span>Augmented Reality</span>
+                            <span>Multimedia Web Programming</span>
+                            <span>Sabah's folklore</span>
+                        </div>
+                    </div>
+                </div>
+                
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 RoofCPU. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="https://wa.me/601136556238"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://t.me/roofcpu"><i class="fab fa-telegram"></i></a>
+                <a href="https://www.instagram.com/roofcpu?utm_source=qr&igsh=MWp2bGx3MTlnMTFhMQ=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

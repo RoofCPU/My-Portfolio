@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Video - Ching Kai Jian</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Roof<span>CPU</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="biodata.html"><i class="fas fa-user"></i> Biodata</a></li>
+                <li><a href="portfolio.html"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+                <li><a href="video.html" class="active"><i class="fas fa-video"></i> My Video</a></li>
+                <li><a href="comments.html"><i class="fas fa-comments"></i> Comments</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="video-section">
+        <div class="container">
+            <h1 class="page-title">My Video Showcase</h1>
+            <p class="page-subtitle">Click on timestamps to jump to specific parts of the video</p>
+            
+            <div class="video-container">
+                <div class="main-video">
+                    <div class="video-wrapper">
+                        <!-- YouTube Player will be loaded here by JavaScript -->
+                    </div>
+                    <div class="video-info">
+                        <h3>My Personal Introduction Video</h3>
+                        <p>This video introduces my background, skills, and key achievements. I also share my career goals, career objectives and values.</p>
+                        <div class="video-stats">
+                            <span><i class="fas fa-calendar"></i> Uploaded: December 12, 2025</span>
+                            <span><i class="fas fa-clock"></i> Duration: 3:14</span>
+                        </div>
+                        
+                        <!-- Quick Timestamps -->
+                        <div class="quick-timestamps">
+                            <h4><i class="fas fa-bolt"></i> Quick Jump:</h4>
+                            <div class="timestamp-buttons">
+                                <button class="timestamp-btn">
+                                    <i class="fas fa-user"></i> Intro (0:05)
+                                </button>
+                                <button class="timestamp-btn">
+                                    <i class="fas fa-graduation-cap"></i> Education (0:23)
+                                </button>
+                                <button class="timestamp-btn">
+                                    <i class="fas fa-trophy"></i> Skills (1:21)
+                                </button>
+                                <button class="timestamp-btn">
+                                    <i class="fas fa-briefcase"></i> Projects (2:35)
+                                </button>
+                                <button class="timestamp-btn">
+                                    <i class="fas fa-address-book"></i> Conclusion (3:05)
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video Chapters/Timestamps -->
+                <div class="video-playlist">
+                    <h3><i class="fas fa-list-ol"></i> Video Chapters</h3>
+                    <p class="playlist-description">Click any chapter to jump to that timestamp</p>
+                    
+                    <div class="playlist-items" id="videoChapters">
+                        <div class="playlist-item" data-timestamp="5">
+                            <div class="playlist-thumb">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="playlist-info">
+                                <div class="chapter-header">
+                                    <h4>Introduction</h4>
+                                    <span class="chapter-time">0:05</span>
+                                </div>
+                                <p class="chapter-desc">Personal introduction and background</p>
+                                <div class="chapter-progress">
+                                    <div class="chapter-progress-bar" style="width: 6%"></div>
+                                </div>
+                            </div>
+                            <button class="jump-btn">
+                                <i class="fas fa-forward"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="playlist-item" data-timestamp="23">
+                            <div class="playlist-thumb">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="playlist-info">
+                                <div class="chapter-header">
+                                    <h4>Education Background</h4>
+                                    <span class="chapter-time">0:23</span>
+                                </div>
+                                <p class="chapter-desc">My university education and studies</p>
+                                <div class="chapter-progress">
+                                    <div class="chapter-progress-bar" style="width: 12%"></div>
+                                </div>
+                            </div>
+                            <button class="jump-btn">
+                                <i class="fas fa-forward"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="playlist-item" data-timestamp="81">
+                            <div class="playlist-thumb">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="playlist-info">
+                                <div class="chapter-header">
+                                    <h4>Achievements</h4>
+                                    <span class="chapter-time">1:21</span>
+                                </div>
+                                <p class="chapter-desc">My key achievements</p>
+                                <div class="chapter-progress">
+                                    <div class="chapter-progress-bar" style="width: 24%"></div>
+                                </div>
+                            </div>
+                            <button class="jump-btn">
+                                <i class="fas fa-forward"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="playlist-item" data-timestamp="155">
+                            <div class="playlist-thumb">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="playlist-info">
+                                <div class="chapter-header">
+                                    <h4>Career</h4>
+                                    <span class="chapter-time">2:35</span>
+                                </div>
+                                <p class="chapter-desc">My career goals and objectives</p>
+                                <div class="chapter-progress">
+                                    <div class="chapter-progress-bar" style="width: 38%"></div>
+                                </div>
+                            </div>
+                            <button class="jump-btn">
+                                <i class="fas fa-forward"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="playlist-item" data-timestamp="185">
+                            <div class="playlist-thumb">
+                                <i class="fas fa-address-book"></i>
+                            </div>
+                            <div class="playlist-info">
+                                <div class="chapter-header">
+                                    <h4>Outro</h4>
+                                    <span class="chapter-time">3:05</span>
+                                </div>
+                                <p class="chapter-desc">Gratitude & Contact info</p>
+                                <div class="chapter-progress">
+                                    <div class="chapter-progress-bar" style="width: 20%"></div>
+                                </div>
+                            </div>
+                            <button class="jump-btn">
+                                <i class="fas fa-forward"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Video Controls -->
+                    <div class="video-controls-panel">
+                        <h4><i class="fas fa-sliders-h"></i> Video Controls</h4>
+                        <div class="control-buttons">
+                            <button class="control-btn">
+                                <i class="fas fa-play"></i> Play
+                            </button>
+                            <button class="control-btn">
+                                <i class="fas fa-pause"></i> Pause
+                            </button>
+                            <button class="control-btn">
+                                <i class="fas fa-redo"></i> Restart
+                            </button>
+                        </div>
+                        <div class="current-time">
+                            <span>Current Time: <span id="currentVideoTime">0:00</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="video-gallery">
+                <h3>More Multimedia Content</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-media">
+							<iframe width="360" height="215" src="https://www.youtube.com/embed/ZuOLKjNdWgo?si=BDTk3l3uKsD-9Ql7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                
+                        </div>
+                        <p><i class="fas fa-video-camera"></i> Augmented Reality - Audio/Video Integration</p>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <div class="gallery-media">
+                            <iframe width="360" height="215" src="https://www.youtube.com/embed/sLOmxbM4vGQ?si=u1bmT84VXVS6rN16" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <p><i class="fas fa-palette"></i> Computer Graphics - OpenGL</p>
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <div class="gallery-media">
+                            <iframe width="360" height="215" src="https://www.youtube.com/embed/P9XQvbLX2ac?si=0Gn8dZb9FcJc0bAx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <p><i class="fas fa-file-video"></i> Video Creation - SanDisk Advertisement</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 RoofCPU. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="https://wa.me/601136556238"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://t.me/roofcpu"><i class="fab fa-telegram"></i></a>
+                <a href="https://www.instagram.com/roofcpu?utm_source=qr&igsh=MWp2bGx3MTlnMTFhMQ=="><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

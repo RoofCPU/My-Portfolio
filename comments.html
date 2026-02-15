@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments - Ching Kai Jian</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Roof<span>CPU</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="biodata.html"><i class="fas fa-user"></i> Biodata</a></li>
+                <li><a href="portfolio.html"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+                <li><a href="video.html"><i class="fas fa-video"></i> My Video</a></li>
+                <li><a href="comments.html" class="active"><i class="fas fa-comments"></i> Comments</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="comments-section">
+        <div class="container">
+            <h1 class="page-title">Your Comments</h1>
+            <p class="page-subtitle">Share your thoughts and feedback with me. Your comments will appear instantly below!</p>
+            
+            <div class="comments-container">
+                <div class="comment-form-container">
+                    <h3><i class="fas fa-edit"></i> Leave a Comment</h3>
+                    <form id="commentForm" class="comment-form">
+                        <div class="form-group">
+                            <label for="name"><i class="fas fa-user"></i> Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="category"><i class="fas fa-tag"></i> Category</label>
+                            <select id="category" name="category">
+                                <option value="general">General Feedback</option>
+                                <option value="portfolio">Portfolio Feedback</option>
+                                <option value="collaboration">Collaboration Inquiry</option>
+                                <option value="question">Question</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message"><i class="fas fa-comment"></i> Your Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Share your thoughts, suggestions, or questions..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="rating"><i class="fas fa-star"></i> Rating</label>
+                            <div class="rating-stars">
+                                <span class="star" data-value="1">★</span>
+                                <span class="star" data-value="2">★</span>
+                                <span class="star" data-value="3">★</span>
+                                <span class="star" data-value="4">★</span>
+                                <span class="star" data-value="5">★</span>
+                            </div>
+                            <input type="hidden" id="rating" name="rating" value="0">
+                            <small class="rating-hint">Click stars to rate</small>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="subscribe" name="subscribe">
+                            <label for="subscribe">Subscribe to updates about my projects</label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i> Submit Comment
+                            </button>
+                            <button type="reset" class="btn btn-secondary">
+                                <i class="fas fa-redo"></i> Clear Form
+                            </button>
+                        </div>
+                        
+                        <div class="form-note">
+                            <small><i class="fas fa-info-circle"></i> Comments are saved locally in your browser</small>
+                        </div>
+                    </form>
+                    
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+                
+                <div class="comments-list-container">
+                    <h3><i class="fas fa-comments"></i> Recent Comments <span id="commentCount" class="comment-count">Loading...</span></h3>
+                    <div class="comments-list">
+                        <!-- Default comments will remain -->
+                        <div class="comment-item">
+                            <div class="comment-header">
+                                <div class="comment-author">
+                                    <img src="https://i.pravatar.cc/40?img=1" alt="Sarah Johnson">
+                                    <div>
+                                        <h4>Sarah Johnson</h4>
+                                        <span class="comment-date">March 20, 2025 • 14:30</span>
+                                    </div>
+                                </div>
+                                <div class="comment-rating">
+                                    ★★★★☆
+                                </div>
+                            </div>
+                            <div class="comment-content">
+                                <p>Great portfolio! I really enjoyed watching your introduction video. The website design is clean and professional.</p>
+                            </div>
+                            <div class="comment-category">
+                                <span class="category-badge">Portfolio Feedback</span>
+                            </div>
+                        </div>
+                        
+                        <div class="comment-item">
+                            <div class="comment-header">
+                                <div class="comment-author">
+                                    <img src="https://i.pravatar.cc/40?img=2" alt="Michael Chen">
+                                    <div>
+                                        <h4>Michael Chen</h4>
+                                        <span class="comment-date">March 18, 2025 • 11:45</span>
+                                    </div>
+                                </div>
+                                <div class="comment-rating">
+                                    ★★★★★
+                                </div>
+                            </div>
+                            <div class="comment-content">
+                                <p>Impressive work on the e-commerce project. The responsive design works perfectly on all my devices.</p>
+                            </div>
+                            <div class="comment-category">
+                                <span class="category-badge">General Feedback</span>
+                            </div>
+                        </div>
+                        
+                        <div class="comment-item">
+                            <div class="comment-header">
+                                <div class="comment-author">
+                                    <img src="https://i.pravatar.cc/40?img=3" alt="Emma Wilson">
+                                    <div>
+                                        <h4>Emma Wilson</h4>
+                                        <span class="comment-date">March 15, 2025 • 09:20</span>
+                                    </div>
+                                </div>
+                                <div class="comment-rating">
+                                    ★★★☆☆
+                                </div>
+                            </div>
+                            <div class="comment-content">
+                                <p>Nice website! I would suggest adding more project details and maybe some case studies.</p>
+                            </div>
+                            <div class="comment-category">
+                                <span class="category-badge">Suggestion</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="comments-info">
+                        <p><i class="fas fa-lightbulb"></i> <strong>Tip:</strong> Your comments are saved in your browser's local storage. They'll remain even if you refresh the page!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 RoofCPU. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="https://wa.me/601136556238" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://t.me/roofcpu" title="Telegram"><i class="fab fa-telegram"></i></a>
+                <a href="https://www.instagram.com/roofcpu?utm_source=qr&igsh=MWp2bGx3MTlnMTFhMQ==" title="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
